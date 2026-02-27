@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.5s ease;
+}
+
+/* THEMES */
+.container.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+.container.light {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  color: #222;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.theme-toggle {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.container.dark .theme-toggle {
+  background: white;
+  color: black;
+}
+
+.container.light .theme-toggle {
+  background: black;
+  color: white;
+}
+
+/* TABS */
+.tabs-container {
+  display: flex;
+  gap: 25px;
+  padding: 30px 40px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.fade-in {
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tab {
+  flex: 1;
+  min-width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container.dark .tab {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.container.light .tab {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.tab:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.tab-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  font-size: 24px;
+}
+
+/* CODE */
+pre {
+  background: #111;
+  color: #00ffcc;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+  font-weight: 500;
+}
